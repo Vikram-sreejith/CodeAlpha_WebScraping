@@ -2,7 +2,7 @@ import requests
 from bs4 import BeautifulSoup
 import pandas as pd
 
-dataset_path = r"D:\vikram project\New folder\google_play_store.csv"
+dataset_path = r"C:\Users\vikra\Documents\google_play_store.csv"
 
 url = "http://quotes.toscrape.com/"
 response = requests.get(url)
@@ -23,4 +23,5 @@ df = pd.DataFrame(quotes_data)
 df.to_csv(dataset_path, index=False, encoding="utf-8")
 
 print(f"✅ Data scraped and saved as '{dataset_path}'")
+
 print(df.head())
